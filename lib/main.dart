@@ -3,33 +3,33 @@ import 'package:webview_flutter/webview_flutter.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const SpoilaApp());
+  runApp(const EspuelaApp());
 }
 
-class SpoilaApp extends StatelessWidget {
-  const SpoilaApp({super.key});
+class EspuelaApp extends StatelessWidget {
+  const EspuelaApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Spoila.tv',
+      title: 'Espuela.tv',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         primarySwatch: Colors.red,
       ),
-      home: const SpoilaHomePage(),
+      home: const EspuelaHomePage(),
     );
   }
 }
 
-class SpoilaHomePage extends StatefulWidget {
-  const SpoilaHomePage({super.key});
+class EspuelaHomePage extends StatefulWidget {
+  const EspuelaHomePage({super.key});
 
   @override
-  State<SpoilaHomePage> createState() => _SpoilaHomePageState();
+  State<EspuelaHomePage> createState() => _EspuelaHomePageState();
 }
 
-class _SpoilaHomePageState extends State<SpoilaHomePage> {
+class _EspuelaHomePageState extends State<EspuelaHomePage> {
   late final WebViewController _controller;
   bool _isLoading = true;
 
@@ -54,7 +54,8 @@ class _SpoilaHomePageState extends State<SpoilaHomePage> {
         ),
       )
       ..loadRequest(
-        Uri.parse('https://spoila.tv'), // cambia si la URL es otra
+        // ⚠️ PON AQUÍ LA URL REAL DE LA PÁGINA
+        Uri.parse('https://espuela.tv'),
       );
   }
 
@@ -62,7 +63,7 @@ class _SpoilaHomePageState extends State<SpoilaHomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Spoila.tv'),
+        title: const Text('Espuela.tv'),
         centerTitle: true,
       ),
       body: Stack(
